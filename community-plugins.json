@@ -31617,5 +31617,12 @@
     "author": "JD",
     "description": "This plugin has not been manually reviewed by Obsidian staff. A Todoist tasks board with sidebar and embedded views. Full 2-way sync.",
     "repo": "propranolol11/todoist-board"
+  },
+  {
+    "id": "ai-organiser",
+    "name": "AI Organiser",
+    "author": "L Strydom",
+    "description": "AI-powered note organization with 50+ commands: tagging, summarization, web research, meeting minutes, presentations, semantic search, Kindle sync, and more. Supports 14 cloud providers and local LLMs.",
+    "repo": "Lbstrydom/ai-organiser"
   }
 ]
